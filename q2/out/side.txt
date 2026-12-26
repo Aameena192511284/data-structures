@@ -1,0 +1,13 @@
+ARRAY                                         | LINKED LIST
+#    Command   Result     front rear size     | #    Command   Result     front rear size
+1    ENQ 101   OK             0    0    1     | 1    ENQ 101   OK             0    0    1
+2    ENQ 102   OK             0    1    2     | 2    ENQ 102   OK             0    1    2
+3    ENQ 103   OK             0    2    3     | 3    ENQ 103   OK             0    2    3
+4    ENQ 104   OK             0    3    4     | 4    ENQ 104   OK             0    3    4
+5    ENQ 105   OK             0    4    5     | 5    ENQ 105   OK             0    4    5
+6    ENQ 106   FULL           0    4    5     | 6    ENQ 106   FULL           0    4    5
+7    DEQ       101            1    4    4     | 7    DEQ       101            1    4    4
+8    DEQ       102            2    4    3     | 8    DEQ       102            2    4    3
+9    ENQ 106   OK             2    0    4     | 9    ENQ 106   OK             2    0    4
+10   ENQ 107   OK             2    1    5     | 10   ENQ 107   OK             2    1    5
+11   DEQ       103            3    1    4     | 11   DEQ       103            3    1    4

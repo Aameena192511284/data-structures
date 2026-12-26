@@ -1,0 +1,4 @@
+| Growth | realloc calls | elements copied | time (ms) |
+|---|---|---|---|
+| doubling | 15 | 131068 | 0.045 |
+| +10 | 10000 | 499990000 | 0.143 |

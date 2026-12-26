@@ -1,0 +1,24 @@
+Line 5 rejected: missing or extra field
+Line 10 rejected: meal type is not B, L or D
+ID     Name         Meal  Qty     Rate
+101    Arun         L       1    60.00
+102    Bala         L       3    60.00
+103    Charu        B       1    30.00
+104    Divya        D       1    50.00
+105    Farhan       L       3    60.00
+101    Arun         B       3    30.00
+102    Bala         B       1    30.00
+103    Charu        B       2    30.00
+104    Divya        L       1    60.00
+105    Farhan       B       1    30.00
+101    Arun         D       2    50.00
+103    Charu        B       3    30.00
+
+Student bills
+101    Arun             250.00
+102    Bala             210.00
+103    Charu            180.00
+104    Divya            110.00
+105    Farhan           210.00
+Highest bill: 101 Arun (250.00)
+Parallel-array result: highest id = 101

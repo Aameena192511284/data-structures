@@ -1,0 +1,8 @@
+| n | linear | binary (loop) | insertion | selection | recursive binary max depth |
+|---|---|---|---|---|---|
+| 10 | 4 B | 12 B | 12 B | 16 B | 5 |
+| 100 | 4 B | 12 B | 12 B | 16 B | 8 |
+| 1000 | 4 B | 12 B | 12 B | 16 B | 11 |
+| 10000 | 4 B | 12 B | 12 B | 16 B | 15 |
+| 100000 | 4 B | 12 B | 12 B | 16 B | 18 |
+| 1000000 | 4 B | 12 B | 12 B | 16 B | 21 |

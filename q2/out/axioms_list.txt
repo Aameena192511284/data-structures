@@ -1,0 +1,4 @@
+A1 IsEmpty(Create()) = 1 (expect 1)
+A2 IsEmpty(Enqueue(q,7)) = 0 (expect 0)
+A3 Front(Enqueue(Create(),7)) = 7 (expect 7)
+A4 Dequeue(Enqueue(Create(),7)) leaves empty = 1 (expect 1)

@@ -1,0 +1,16 @@
+rec.c:11:12:fact	48	static
+rec.c:17:12:gcd	32	static
+rec.c:18:15:power	48	static
+rec.c:25:12:bsearch_rec	64	static
+rec.c:32:12:fib_plain	48	static
+rec.c:34:12:fib_memo	48	static
+rec.c:41:12:fib_iter	16	static
+rec.c:47:13:hanoi	32	static
+rec.c:56:12:fact_tail	32	static
+rec.c:57:12:fact_loop	16	static
+rec.c:59:18:sum_rec	32	static
+rec.c:60:18:sum_tail	32	static
+rec.c:62:15:time_fib	80	static
+rec.c:72:13:demo	112	static
+rec.c:82:13:tests	64	static
+rec.c:91:5:main	144	static

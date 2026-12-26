@@ -1,0 +1,2 @@
+100000 pairs: mean 0.385 ms
+1000000 pairs: mean 4.060 ms

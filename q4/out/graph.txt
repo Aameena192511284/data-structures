@@ -1,0 +1,4 @@
+| Representation | Formula | Bytes |
+|---|---|---|
+| Adjacency matrix (int) | V x V x 4 | 40000 |
+| Adjacency list (undirected) | V x 8 + 2E x 16 | 10400 |

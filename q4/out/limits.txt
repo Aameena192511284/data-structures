@@ -1,0 +1,8 @@
+| Type | Size (bytes) | Minimum | Maximum |
+|---|---|---|---|
+| char | 1 | -128 | 127 |
+| short | 2 | -32768 | 32767 |
+| int | 4 | -2147483648 | 2147483647 |
+| long | 8 | -9223372036854775808 | 9223372036854775807 |
+| float | 4 | 1.175494e-38 (smallest positive) | 3.402823e+38 |
+| double | 8 | 2.225074e-308 (smallest positive) | 1.797693e+308 |

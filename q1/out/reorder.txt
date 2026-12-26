@@ -1,0 +1,6 @@
+| Member order | sizeof | Padding bytes |
+|---|---|---|
+| id, name, meal, qty, rate (original) | 48 | 1 |
+| meal, rate, name, id, qty | 56 | 9 |
+| rate, id, qty, name, meal | 48 | 1 |
+| name, rate, meal, id, qty | 56 | 9 |

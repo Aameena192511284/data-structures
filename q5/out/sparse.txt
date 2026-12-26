@@ -1,0 +1,7 @@
+| non-zeros | full bytes | triplet bytes | full transpose (us) | triplet transpose (us) | smaller form |
+|---|---|---|---|---|---|
+| 1% | 40000 | 1212 | 3.39 | 0.41 | triplet |
+| 5% | 40000 | 6012 | 3.37 | 1.18 | triplet |
+| 10% | 40000 | 12012 | 3.37 | 1.99 | triplet |
+| 30% | 40000 | 36012 | 3.60 | 6.81 | triplet |
+| 40% | 40000 | 48012 | 3.36 | 8.45 | full |

@@ -1,0 +1,4 @@
+bad.c: In function ‘main’:
+bad.c:5:6: error: invalid use of incomplete typedef ‘Stack’
+    5 |     s->top = 0;          /* illegal: representation is hidden */
+      |      ^~

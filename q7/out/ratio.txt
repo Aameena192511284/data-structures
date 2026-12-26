@@ -1,0 +1,10 @@
+| algorithm | n | T(n) | T(2n) | ratio | expected |
+|---|---|---|---|---|---|
+| linear search | 100000 | 81383.8 ns | 169158.6 ns | 2.08 | 2 |
+| linear search | 200000 | 147282.9 ns | 465460.0 ns | 3.16 | 2 |
+| linear search | 400000 | 278797.5 ns | 756625.0 ns | 2.71 | 2 |
+| binary search | 100000 | 29.4 ns | 30.9 ns | 1.05 | about 1 |
+| binary search | 200000 | 31.5 ns | 33.8 ns | 1.08 | about 1 |
+| binary search | 400000 | 32.5 ns | 33.2 ns | 1.02 | about 1 |
+| insertion sort | 10000 | 10.0 ms | 38.6 ms | 3.87 | 4 |
+| insertion sort | 20000 | 38.5 ms | 166.4 ms | 4.32 | 4 |

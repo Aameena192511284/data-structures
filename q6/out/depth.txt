@@ -1,0 +1,6 @@
+| n | sum_rec -O0 | sum_tail -O0 | sum_tail -O2 |
+|---|---|---|---|
+| 10000 | OK | OK | OK |
+| 100000 | OK | OK | OK |
+| 500000 | crash (segfault) | crash (segfault) | OK |
+| 1000000 | crash (segfault) | crash (segfault) | OK |

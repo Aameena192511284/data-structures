@@ -1,0 +1,4 @@
+| Traversal | mean of 5 runs (ms) | sum |
+|---|---|---|
+| row order | 9.46 | 16777216 |
+| column order | 93.86 | 16777216 |

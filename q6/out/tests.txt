@@ -1,0 +1,10 @@
+fact(0)=1
+fact(1)=1
+fact(20)=2432902008176640000
+fact(21)=0 (0 = overflow reported)
+gcd(0,0)=0
+gcd(0,5)=5
+power(2,0)=1
+power(2,-3)=0.125
+absent key 9 -> -1
+empty array -> -1

@@ -1,0 +1,16 @@
+
+=================================================================
+==4965==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 24 byte(s) in 1 object(s) allocated from:
+    #0 0x7cb41a2719c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x5cb211bb2913 in st_create /workspaces/data-structures/q3/stack.c:7
+    #2 0x7cb419f8b28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #3 0x5cb211bb2834 in _start (/workspaces/data-structures/q3/leak+0x1834) (BuildId: eab933d1efd8b5539305b3580f9d7bc6b76bb1b4)
+
+Indirect leak of 32768 byte(s) in 1 object(s) allocated from:
+    #0 0x7cb41a270778 in realloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:85
+    #1 0x5cb211bb2ab5 in st_push /workspaces/data-structures/q3/stack.c:19
+
+SUMMARY: AddressSanitizer: 32792 byte(s) leaked in 2 allocation(s).
+exit status 1

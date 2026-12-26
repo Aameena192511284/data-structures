@@ -1,0 +1,6 @@
+Array (index order): Admin Library CSBlock ECEBlock Mech Hostel Canteen Auditorium 
+Linked list (head to tail): Admin Library CSBlock ECEBlock Mech Hostel Canteen Auditorium 
+Stack (pop order, LIFO): Auditorium Canteen Hostel Mech ECEBlock CSBlock Library Admin 
+Queue (dequeue order, FIFO): Admin Library CSBlock ECEBlock Mech Hostel Canteen Auditorium 
+Neighbours of Admin: Library CSBlock Auditorium 
+Children of Engineering: CSE ECE MECH 

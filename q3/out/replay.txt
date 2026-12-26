@@ -1,0 +1,11 @@
+after  1000 actions: size=  638 top=879
+after  2000 actions: size= 1421 top=427
+after  3000 actions: size= 2132 top=924
+after  4000 actions: size= 2745 top=622
+after  5000 actions: size= 3458 top=412
+after  6000 actions: size= 4161 top=330
+after  7000 actions: size= 4849 top=297
+after  8000 actions: size= 5423 top=994
+after  9000 actions: size= 6154 top=439
+after 10000 actions: size= 6837 top=165
+pushes=10000 successful_pops=3163 final_size=6837 check(pushes-pops)=6837 PASS

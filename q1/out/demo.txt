@@ -1,0 +1,4 @@
+records=12
+after insert: records=13
+search 999: index 12
+after delete: records=12, search 999: -1

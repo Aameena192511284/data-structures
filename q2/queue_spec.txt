@@ -1,0 +1,8 @@
+ADT Queue of integer tokens (FIFO), capacity N
+Create()      pre: none                post: returns an empty queue, size 0
+Enqueue(q,x)  pre: q valid, not full   post: x is the new rear, size+1; returns 1. If full: q unchanged, returns 0
+Dequeue(q,&x) pre: q valid, not empty  post: x = old front, removed, size-1; returns 1. If empty: q unchanged, returns 0
+Front(q,&x)   pre: q valid, not empty  post: x = front, q unchanged; returns 1. If empty: returns 0
+IsEmpty(q)    pre: q valid             post: 1 iff size = 0
+IsFull(q)     pre: q valid             post: 1 iff size = N
+Size(q)       pre: q valid             post: number of tokens, 0..N

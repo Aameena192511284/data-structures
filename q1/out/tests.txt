@@ -1,0 +1,27 @@
+--- empty ---
+ID     Name         Meal  Qty     Rate
+No valid records: nothing to bill.
+Parallel-array result: highest id = -1
+--- missing ---
+Line 1 rejected: missing or extra field
+ID     Name         Meal  Qty     Rate
+No valid records: nothing to bill.
+Parallel-array result: highest id = -1
+--- qty0 ---
+ID     Name         Meal  Qty     Rate
+101    Arun         L       0    60.00
+
+Student bills
+101    Arun               0.00
+Highest bill: 101 Arun (0.00)
+Parallel-array result: highest id = 101
+--- neg ---
+Line 1 rejected: negative rate
+ID     Name         Meal  Qty     Rate
+No valid records: nothing to bill.
+Parallel-array result: highest id = -1
+--- long ---
+Line 1 rejected: name longer than 29 characters
+ID     Name         Meal  Qty     Rate
+No valid records: nothing to bill.
+Parallel-array result: highest id = -1

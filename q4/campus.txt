@@ -1,0 +1,22 @@
+BUILDINGS 8
+Admin Library CSBlock ECEBlock Mech Hostel Canteen Auditorium
+CONNECTIONS 10
+0 1
+0 2
+0 7
+1 2
+2 3
+3 4
+4 5
+5 6
+6 7
+1 6
+DEPARTMENTS 8
+Engineering -1
+CSE 0
+ECE 0
+MECH 0
+AIML 1
+CyberSecurity 1
+VLSI 2
+Robotics 3
